@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact | Tabin</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <a class="logo" href="index.html">tabin<span>.</span></a>
+      <div>
+        <a href="index.html">Home</a><a href="about.html">About</a
+        ><a href="projects.html">Projects</a
+        ><a class="active" href="contact.html">Contact</a>
+      </div>
+    </nav>
+    <main class="page">
+      <small>CONTACT</small>
+      <h1>Let's connect<span>.</span></h1>
+      <p>Complete the form below to open a prepared email in your email app.</p>
+      <div class="cards two">
+        <form id="contactForm">
+          <label>Name<input name="name" id="name" required /></label
+          ><label>Email<input type="email" name="email" required /></label
+          ><label>Contact purpose</label>
+          <div>
+            <label
+              ><input type="radio" name="topic" value="Project" required />
+              Project</label
+            >
+            <label><input type="radio" name="topic" value="Job" /> Job</label>
+            <label
+              ><input type="radio" name="topic" value="Other" /> Other</label
+            >
+          </div>
+          <label
+            >Topic<select name="topicDetail" required>
+              <option value="">Select</option>
+              <option>Android</option>
+              <option>Flutter</option>
+              <option>Collaboration</option>
+              <option>Other</option>
+            </select></label
+          ><label
+            >Message<textarea
+              name="message"
+              rows="5"
+              minlength="10"
+              required
+            ></textarea></label
+          ><label
+            ><input type="checkbox" name="confirmed" required /> Confirm details
+            are correct</label
+          ><button class="btn" type="submit">Send email</button>
+          <p id="formMessage" aria-live="polite"></p>
+        </form>
+        <article>
+          <h2>Links</h2>
+          <p>
+            Browse my <a href="projects.html">projects</a> or learn
+            <a href="about.html">about me</a>.
+          </p>
+          <p>tabin23105101510@diu.edu.bd</p>
+          <p>[GitHub]</p>
+          <p>[LinkedIn]</p>
+        </article>
+      </div>
+    </main>
+    <footer>© <span id="year"></span> Tabin</footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

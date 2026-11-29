@@ -1,0 +1,262 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f5f7fb;
+  color: #202438;
+  font:
+    16px/1.65 Inter,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+}
+a {
+  color: #5076e7;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+nav {
+  position: sticky;
+  top: 0;
+  background: #ffffffdf;
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid #e6eaf2;
+  z-index: 5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px max(calc((100vw - 1050px) / 2), 20px);
+}
+nav div {
+  display: flex;
+  gap: 5px;
+}
+nav div a {
+  font-size: 13px;
+  color: #69738a;
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+nav div a.active,
+nav div a:hover {
+  background: #eaf0ff;
+  color: #4269d7;
+}
+.logo {
+  font-size: 22px;
+  font-weight: 900;
+  color: #202438;
+}
+.logo span,
+span {
+  color: #5076e7;
+}
+.hero,
+.page,
+body > main {
+  max-width: 1050px;
+  margin: auto;
+}
+.hero {
+  padding: 70px 20px;
+  min-height: 550px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 40px;
+  align-items: center;
+}
+.page {
+  padding: 60px 20px;
+}
+.hero h1,
+.page h1 {
+  font-size: clamp(40px, 6vw, 65px);
+  letter-spacing: -3px;
+  line-height: 1.1;
+  margin: 10px 0 20px;
+}
+.hero p,
+.page > p {
+  color: #6b7589;
+}
+.hero aside {
+  text-align: center;
+  padding: 30px;
+}
+.glass,
+article,
+form {
+  background: #fff;
+  border: 1px solid #e7ebf3;
+  border-radius: 23px;
+  box-shadow: 0 15px 45px #2235500a;
+  padding: 24px;
+}
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 28px;
+  display: block;
+  object-fit: cover;
+  object-position: center top;
+  margin: auto;
+}
+.profile h2 {
+  font-size: 20px;
+}
+.tags {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.tags span {
+  background: #eef2ff;
+  color: #5076e7;
+  padding: 5px 9px;
+  border-radius: 9px;
+  font-size: 11px;
+}
+.btn {
+  display: inline-block;
+  background: #5076e7;
+  color: white;
+  border-radius: 12px;
+  padding: 12px 17px;
+  font-weight: 700;
+  font-size: 13px;
+  border: 0;
+  cursor: pointer;
+}
+.ghost {
+  background: white;
+  color: #3b4760;
+  border: 1px solid #e7ebf3;
+}
+.muted {
+  font-size: 12px;
+}
+section {
+  padding: 35px 20px;
+}
+small {
+  color: #5076e7;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+.section-title h2,
+h2 {
+  letter-spacing: -0.8px;
+}
+.cards {
+  display: grid;
+  gap: 16px;
+  margin: 22px 0;
+}
+.three {
+  grid-template-columns: repeat(3, 1fr);
+}
+.two {
+  grid-template-columns: repeat(2, 1fr);
+}
+article p {
+  font-size: 14px;
+  color: #687287;
+}
+article i {
+  font-size: 23px;
+  color: #5076e7;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+td,
+th {
+  padding: 13px;
+  border-bottom: 1px solid #e9edf4;
+  text-align: left;
+  font-size: 13px;
+}
+th {
+  background: #edf2ff;
+  color: #435b97;
+}
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 12px 0;
+}
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #e1e6f0;
+  border-radius: 10px;
+  background: #fbfcff;
+  font: inherit;
+}
+input[type="checkbox"],
+input[type="radio"] {
+  margin-right: 6px;
+}
+form .btn {
+  margin-top: 10px;
+}
+#formMessage {
+  min-height: 26px;
+  margin: 14px 0 0;
+  font-size: 13px;
+  font-weight: 700;
+}
+#formMessage.success {
+  color: #1f7a4c;
+}
+#formMessage.error {
+  color: #b13b3b;
+}
+footer {
+  border-top: 1px solid #e5e9f1;
+  padding: 22px;
+  text-align: center;
+  color: #8a93a6;
+  font-size: 12px;
+  margin-top: 35px;
+}
+@media (max-width: 750px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 40px 20px;
+  }
+  .three,
+  .two {
+    grid-template-columns: 1fr;
+  }
+  .page {
+    padding: 40px 16px;
+  }
+  nav {
+    padding: 12px;
+    flex-wrap: wrap;
+    gap: 9px;
+  }
+  nav div {
+    gap: 0;
+  }
+  nav div a {
+    padding: 7px;
+    font-size: 11px;
+  }
+  .hero h1,
+  .page h1 {
+    letter-spacing: -2px;
+  }
+}
